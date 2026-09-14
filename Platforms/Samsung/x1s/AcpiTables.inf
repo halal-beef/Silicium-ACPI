@@ -6,6 +6,7 @@
   VERSION_STRING                 = 1.0
 
 [Sources]
+  S5E9830/DBG2.aslc
   S5E9830/FADT.aslc
   S5E9830/GTDT.aslc
   S5E9830/MADT.aslc
